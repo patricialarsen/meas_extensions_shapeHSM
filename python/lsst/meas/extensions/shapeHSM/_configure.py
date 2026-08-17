@@ -43,4 +43,4 @@ def configure_hsm(config):
     ]
     config.slots.shape = "ext_shapeHSM_HsmSourceMoments"
     config.slots.psfShape = "ext_shapeHSM_HsmPsfMoments"
-    config.plugins["ext_shapeHSM_HsmShapeRegauss"].deblendNChild = "deblend_nChild"
+    config.plugins["ext_shapeHSM_HsmShapeRegauss"].deblendNChild = ""

@@ -195,9 +195,6 @@ class HsmShapePlugin(measBase.SingleFramePlugin):
         # Extract the centroid from the record.
         center = self.centroidExtractor(record, self.flagHandler)
 
-        if self.hasDeblendKey and record.get(self.deblendKey) > 0:
-            raise measBase.MeasurementError(self.PARENT_SOURCE.doc, self.PARENT_SOURCE.number)
-
         # Get the bounding box of the source's footprint.
         bbox = record.getFootprint().getBBox()
 
